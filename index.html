@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+    integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body class="bg-[#F9F9F9] text-black overflow-x-hidden">
+
+  <!-- burdger boshlanishi -->
+  <div
+    class="relative overflow-hidden bg-[#FFAB08] rounded-b-[50%] -mx-16 px-16 md:mx-0 md:px-0 md:rounded-b-[80%] pb-10 md:pb-16 pt-6">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-center items-center mb-6 md:mb-8">
+        <a href="#" class="text-white font-extrabold text-2xl tracking-tight flex items-center gap-2">
+          <h3>YourMeal</h3>
+          <i class="fa-solid fa-utensils text-xl"></i>
+        </a>
+      </div>
+
+      <div
+        class="flex flex-col-reverse md:flex-row items-center justify-center gap-6 md:gap-8 max-w-4xl mx-auto text-center md:text-left">
+        <img src="./g10.svg" alt="Сочный бургер" class="w-48 md:w-72 h-48 md:h-72 object-contain">
+
+        <div>
+          <h1 class="font-extrabold text-3xl md:text-5xl text-white leading-tight">
+            Только самые
+          </h1>
+          <h3 class="block text-[#FF5C00] font-extrabold text-3xl md:text-5xl leading-tight mb-4 md:mb-6">
+            сочные бургеры!
+          </h3>
+          <div class="text-white text-sm md:text-base flex items-center justify-center md:justify-start gap-1">
+            <h3>Бесплатная доставка от</h3>
+            <h3 class="font-bold">599₽</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="overflow: hidden;" class="  [320px] mx-auto px-4 my-8">
+    <div class="flex items-center justify-between gap-4 pb-2 max-w-6xl mx-auto">
+      <button class="flex items-center gap-2 bg-[#FFAB08] text-black font-medium px-4 py-2 rounded-full ">
+        <h3>Бургеры</h3>
+      </button>
+      <button class="flex items-center gap-2 bg-white text-black font-medium px-4 py-2 rounded-full ">
+        <h3>Закуски</h3>
+      </button>
+      <button  class="hidden lg:flex items-center gap-2  bg-white  text-black font-medium px-4 py-2 rounded-full">
+        <h3 style="white-space: wrap;">Хот-доги</h3>
+      </button>
+      <button class=" flex items-center gap-2 bg-white text-black font-medium px-4 py-2 rounded-full ">
+        <h3>Комбо</h3>
+      </button>
+      <button class=" flex items-center gap-2 bg-white text-black font-medium px-4 py-2 rounded-full ">
+        <h3 style="white-space: wrap;">Шаурма</h3>
+      </button>
+      <button class=" flex items-center gap-2 bg-white text-black font-medium px-4 py-2 rounded-full ">
+        <h3>Пицца</h3>
+      </button>
+      <button class=" flex items-center gap-2 bg-white text-black font-medium px-4 py-2 rounded-full ">
+        <h3>Вок</h3>
+      </button>
+      <button class="  flex items-center gap-2 bg-white text-black font-medium px-4 py-2 rounded-full ">
+        <h3>Десерты</h3>
+      </button>
+      <button class="   flex items-center gap-2 bg-white text-black font-medium px-4 py-2 rounded-full ">
+        <h3>Соусы</h3>
+      </button>
+    </div>
+  </div>
+
+  <div class=" px-4 mx-auto pb-20">
+    <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-start gap-8">
+
+      <div class="w-full lg:w-[300px]  lg:mt-16 bg-white rounded-2xl p-4 shadow-xs text-black">
+        <div class="flex items-center justify-between lg:pb-3 lg:border-b lg:border-[#F2F2F3]">
+          <h2 class="text-lg lg:text-2xl font-semibold">Корзина</h2>
+          <div class="bg-[#F2F2F3] px-4 py-0.5 rounded-md">
+            <h3 class="text-xs font-normal">4</h3>
+          </div>
+        </div>
+
+        <div class="hidden lg:block">
+          <div>
+            <div class="flex items-center justify-between py-4 border-b border-[#F2F2F3]">
+              <div class="flex items-center gap-2">
+                <img src="./photo (1).svg" alt="Супер сырный" class="w-16 h-[52px] object-cover rounded-lg">
+                <div class="text-xs">
+                  <h3 class="font-normal text-black">Супер сырный</h3>
+                  <h3 class="text-[#B1B1B1] mt-0.5">512г</h3>
+                  <h3 class="font-normal text-black mt-1.5">550₽</h3>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between w-[84px] h-10 bg-[#F2F2F3] rounded-xl px-3 text-base">
+                <button>
+                  <h3>-</h3>
+                </button>
+                <h3>1</h3>
+                <button>
+                  <h3>+</h3>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between py-4 border-b border-[#F2F2F3]">
+              <div class="flex items-center gap-2">
+                <img src="./Rectangle 2 (2).svg" alt="">
+                <div class="text-xs">
+                  <h3 class="font-normal text-black">Картошка фри</h3>
+                  <h3 class="text-[#B1B1B1] mt-0.5">180г</h3>
+                  <h3 class="font-normal text-black mt-1.5">245₽</h3>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between w-[84px] h-10 bg-[#F2F2F3] rounded-xl px-3 text-base">
+                <button>
+                  <h3>-</h3>
+                </button>
+                <h3>2</h3>
+                <button>
+                  <h3>+</h3>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between py-4 border-b border-[#F2F2F3]">
+              <div class="flex items-center gap-2">
+                <img src="./Rectangle 2.svg" alt="">
+                <div class="text-xs">
+                  <h3 class="font-normal text-black">Жгучий хот-дог</h3>
+                  <h3 class="text-[#B1B1B1] mt-0.5">245г</h3>
+                  <h3 class="font-normal text-black mt-1.5">239₽</h3>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between w-[84px] h-10 bg-[#F2F2F3] rounded-xl px-3 text-base">
+                <button>
+                  <h3>-</h3>
+                </button>
+                <h3>1</h3>
+                <button>
+                  <h3>+</h3>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-4 pb-6">
+            <h3 class="text-base font-normal">Итого</h3>
+            <h3 class="text-base font-normal">1279₽</h3>
+          </div>
+
+          <button class="w-full h-10 bg-[#FF7020] text-white rounded-xl flex items-center justify-center">
+            <h3 class="text-base font-normal">Оформить заказ</h3>
+          </button>
+
+          <div class="flex items-center gap-2 mt-2">
+            <h3 class="text-xs font-normal">Бесплатная доставка</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex-1 w-full">
+        <h2 class="font-bold text-3xl md:text-4xl text-black mb-6">
+          Бургеры
+        </h2>
+
+        <div class="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6">
+          <div
+            class="w-full h-[260px] md:h-[360px] bg-white p-2 md:p-3 rounded-xl md:rounded-2xl flex flex-col justify-between shadow-xs">
+            <div>
+              <img src="./photo.svg" alt="Мясная бомба"
+                class="w-full h-28 md:h-48 object-cover rounded-lg md:rounded-xl mb-2 md:mb-3">
+              <h3 class="font-bold text-base md:text-xl">689₽</h3>
+              <h3 class="text-xs md:text-sm font-medium mt-1">Мясная бомба</h3>
+            </div>
+            <div class="mt-2 md:mt-4">
+              <h3 class="text-xs text-gray-400 mb-1.5 md:mb-2">520г</h3>
+              <button
+                class="w-full h-8 md:h-10 bg-[#F2F2F3] text-black text-xs md:text-base font-medium rounded-lg md:rounded-xl">
+                <h3>Добавить</h3>
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="w-full h-[260px] md:h-[360px] bg-white p-2 md:p-3 rounded-xl md:rounded-2xl flex flex-col justify-between shadow-xs">
+            <div>
+              <img src="./photo (1).svg" alt="Супер сырный"
+                class="w-full h-28 md:h-48 object-cover rounded-lg md:rounded-xl mb-2 md:mb-3">
+              <h3 class="font-bold text-base md:text-xl">550₽</h3>
+              <h3 class="text-xs md:text-sm font-medium mt-1">Супер сырный</h3>
+            </div>
+            <div class="mt-2 md:mt-4">
+              <h3 class="text-xs text-gray-400 mb-1.5 md:mb-2">512г</h3>
+              <button
+                class="w-full h-8 md:h-10 bg-[#F2F2F3] text-black text-xs md:text-base font-medium rounded-lg md:rounded-xl">
+                <h3>Добавить</h3>
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="w-full h-[260px] md:h-[360px] bg-white p-2 md:p-3 rounded-xl md:rounded-2xl flex flex-col justify-between shadow-xs">
+            <div>
+              <img src="./photo (2).svg" alt=""
+                class="w-full h-28 md:h-48 object-cover rounded-lg md:rounded-xl mb-2 md:mb-3">
+              <h3 class="font-bold text-base md:text-xl">639₽</h3>
+              <h3 class="text-xs md:text-sm font-medium mt-1">Сытный</h3>
+            </div>
+            <div class="mt-2 md:mt-4">
+              <h3 class="text-xs text-gray-400 mb-1.5 md:mb-2">580г</h3>
+              <button
+                class="w-full h-8 md:h-10 bg-[#F2F2F3] text-black text-xs md:text-base font-medium rounded-lg md:rounded-xl">
+                <h3>Добавить</h3>
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="w-full h-[260px] md:h-[360px] bg-white p-2 md:p-3 rounded-xl md:rounded-2xl flex flex-col justify-between shadow-xs">
+            <div>
+              <img src="./photo (3).svg" alt="Тяжелый удар"
+                class="w-full h-28 md:h-48  rounded-lg md:rounded-xl mb-2 md:mb-3">
+              <h3 class="font-bold text-base md:text-xl">480₽</h3>
+              <h3 class="text-xs md:text-sm font-medium mt-1">Тяжелый удар</h3>
+            </div>
+            <div class="mt-2 md:mt-4">
+              <h3 class="text-xs text-gray-400 mb-1.5 md:mb-2">470г</h3>
+              <button
+                class="w-full h-8 md:h-10 bg-[#F2F2F3] text-black text-xs md:text-base font-medium rounded-lg md:rounded-xl">
+                <h3>Добавить</h3>
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="w-full h-[260px] md:h-[360px] bg-white p-2 md:p-3 rounded-xl md:rounded-2xl flex flex-col justify-between shadow-xs">
+            <div>
+              <img src="./photo (4).svg" alt="Вечная классика"
+                class="w-full h-28 md:h-48 object-cover rounded-lg md:rounded-xl mb-2 md:mb-3">
+              <h3 class="font-bold text-base md:text-xl">450₽</h3>
+              <h3 class="text-xs md:text-sm font-medium mt-1">Вечная классика</h3>
+            </div>
+            <div class="mt-2 md:mt-4">
+              <h3 class="text-xs text-gray-400 mb-1.5 md:mb-2">450г</h3>
+              <button
+                class="w-full h-8 md:h-10 bg-[#F2F2F3] text-black text-xs md:text-base font-medium rounded-lg md:rounded-xl">
+                <h3>Добавить</h3>
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="w-full h-[260px] md:h-[360px] bg-white p-2 md:p-3 rounded-xl md:rounded-2xl flex flex-col justify-between shadow-xs">
+            <div>
+              <img src="./photo (5).svg" alt="Итальянский"
+                class="w-full h-28 md:h-48 object-cover rounded-lg md:rounded-xl mb-2 md:mb-3">
+              <h3 class="font-bold text-base md:text-xl">560₽</h3>
+              <h3 class="text-xs md:text-sm font-medium mt-1">Итальянский</h3>
+            </div>
+            <div class="mt-2 md:mt-4">
+              <h3 class="text-xs text-gray-400 mb-1.5 md:mb-2">510г</h3>
+              <button
+                class="w-full h-8 md:h-10 bg-[#F2F2F3] text-black text-xs md:text-base font-medium rounded-lg md:rounded-xl">
+                <h3>Добавить</h3>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- oxirgi qism -->
+  <div class="bg-white text-black py-12 px-4">
+    <div class="mx-auto flex max-w-6xl flex-col justify-between gap-8 md:flex-row md:items-start">
+      <div class="flex flex-col items-start gap-8">
+        <a href="#" class="flex items-center gap-2 text-3xl font-extrabold text-[#FF7020]">
+          <h3>YourMeal</h3>
+          <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+        </a>
+
+        <div class="space-y-1 text-xs text-black">
+          <h3>© YourMeal, 2022</h3>
+          <h3>Design: Anastasia Ilina</h3>
+        </div>
+      </div>
+
+      <div class="flex flex-col items-start">
+        <h2 class="text-xl font-normal text-black mb-4">Номер для заказа</h2>
+        <a href="" class="flex items-center gap-2 text-base font-normal text-black">
+
+          <h3>+7(930)833-38-11</h3>
+        </a>
+      </div>
+
+      <div class="flex flex-col items-start">
+        <h2 class="text-xl font-normal text-black mb-4">Мы в соцсетях</h2>
+        <div class="flex items-center gap-4">
+          <a href="#" aria-label="VK"
+            class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#FF7020] text-white">
+            <i class="fa-brands fa-vk text-lg" aria-hidden="true"></i>
+          </a>
+
+          <a href="https://t.me/yourmeal"
+            class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#FF7020] text-white">
+            <i class="fa-brands fa-telegram text-lg"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>
